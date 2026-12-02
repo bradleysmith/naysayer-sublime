@@ -1,0 +1,18 @@
+Thanks for installing Naysayer for Sublime Text!
+
+Activate it in your User Preferences (Preferences -> Settings):
+
+    {
+        "theme": "naysayer.sublime-theme",
+        "color_scheme": "naysayer.sublime-color-scheme"
+    }
+
+IMPORTANT: use the bare file names above, not a path such as
+"Packages/Naysayer/naysayer.sublime-theme". Sublime resolves bare names by
+searching every installed package, but a fully-qualified path can cause the
+theme to load in a partially-resolved state where sidebar text is invisible.
+
+Naysayer is a dark teal and tan palette, ported from the Emacs theme
+naysayer-theme.el by Nick Aversano.
+
+Enjoy!

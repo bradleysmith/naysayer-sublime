@@ -1,0 +1,320 @@
+{
+    "extends": "Adaptive.sublime-theme",
+    "variables": {
+        "bg": "#062329",
+        "bg_panel": "#041b20",
+        "umber": "#0b3335",
+        "umber_border": "#126367",
+        "fg": "#d1b897",
+        "fg_muted": "#7ad0c6",
+        "peach": "#cf8957",
+        "sage": "#8cde94",
+        "red": "#f92672",
+        "blue": "#66d9ef",
+        "sky": "#a1efe4",
+        "orchid": "#ae81ff"
+    },
+    "rules": [
+        {
+            "class": "title_bar",
+            "bg": "var(bg)",
+            "fg": "var(fg)"
+        },
+        {
+            "class": "sidebar_container",
+            "layer0.texture": null,
+            "layer0.tint": "var(bg)",
+            "layer0.opacity": 1.0,
+            "content_margin": [
+                0,
+                4,
+                0,
+                0
+            ]
+        },
+        {
+            "class": "sidebar_tree",
+            "row_padding": [
+                12,
+                4
+            ]
+        },
+        {
+            "class": "sidebar_heading",
+            "color": "var(fg_muted)",
+            "font.bold": true
+        },
+        {
+            "class": "sidebar_label",
+            "color": "var(fg)"
+        },
+        {
+            "class": "sidebar_label",
+            "parents": [
+                {
+                    "class": "tree_row",
+                    "attributes": [
+                        "selected"
+                    ]
+                }
+            ],
+            "color": "var(peach)"
+        },
+        {
+            "class": "vcs_status_badge",
+            "attributes": [
+                "added"
+            ],
+            "layer0.tint": "var(sage)"
+        },
+        {
+            "class": "vcs_status_badge",
+            "attributes": [
+                "modified"
+            ],
+            "layer0.tint": "var(blue)"
+        },
+        {
+            "class": "vcs_status_badge",
+            "attributes": [
+                "deleted"
+            ],
+            "layer0.tint": "var(red)"
+        },
+        {
+            "class": "vcs_status_badge",
+            "attributes": [
+                "untracked"
+            ],
+            "layer0.tint": "var(peach)"
+        },
+        {
+            "class": "tree_row",
+            "attributes": [
+                "selected"
+            ],
+            "layer0.texture": null,
+            "layer0.tint": "var(umber)",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "tree_row",
+            "attributes": [
+                "hover"
+            ],
+            "layer0.texture": null,
+            "layer0.tint": "var(umber)",
+            "layer0.opacity": 0.5
+        },
+        {
+            "class": "tabset_control",
+            "layer0.texture": null,
+            "layer0.tint": "var(bg)",
+            "layer0.opacity": 1.0,
+            "content_margin": [
+                4,
+                0,
+                4,
+                0
+            ]
+        },
+        {
+            "class": "tab_control",
+            "tint_index": -1,
+            "hit_test_level": 0.0,
+            "layer0.opacity": 0.0,
+            "layer1.opacity": 0.0,
+            "layer2.opacity": 0.0
+        },
+        {
+            "class": "tab_control",
+            "attributes": [
+                "selected"
+            ],
+            "tint_index": -1,
+            "layer0.opacity": 0.0,
+            "layer1.tint": "var(umber)",
+            "layer1.opacity": 1.0,
+            "layer2.tint": "var(umber_border)",
+            "layer2.opacity": 1.0
+        },
+        {
+            "class": "tab_control",
+            "attributes": [
+                "hover",
+                "!selected"
+            ],
+            "tint_index": -1,
+            "layer0.opacity": 0.0,
+            "layer1.tint": "var(umber)",
+            "layer1.opacity": 0.45,
+            "layer2.opacity": 0.0
+        },
+        {
+            "class": "tab_label",
+            "fg": "var(fg_muted)"
+        },
+        {
+            "class": "tab_label",
+            "parents": [
+                {
+                    "class": "tab_control",
+                    "attributes": [
+                        "selected"
+                    ]
+                }
+            ],
+            "fg": "var(fg)"
+        },
+        {
+            "class": "tab_label",
+            "attributes": [
+                "dirty"
+            ],
+            "fg": "var(peach)"
+        },
+        {
+            "class": "tab_close_button",
+            "layer0.tint": "var(fg_muted)"
+        },
+        {
+            "class": "tab_close_button",
+            "attributes": [
+                "hover"
+            ],
+            "layer0.tint": "var(red)"
+        },
+        {
+            "class": "tab_close_button",
+            "attributes": [
+                "dirty"
+            ],
+            "layer0.tint": "var(sage)"
+        },
+        {
+            "class": "status_bar",
+            "layer0.texture": null,
+            "layer0.tint": "var(bg)",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "label_control",
+            "parents": [
+                {
+                    "class": "status_bar"
+                }
+            ],
+            "color": "var(fg_muted)"
+        },
+        {
+            "class": "status_button",
+            "min_size": [
+                60,
+                0
+            ]
+        },
+        {
+            "class": "panel_control",
+            "layer0.texture": null,
+            "layer0.tint": "var(bg_panel)",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "text_line_control",
+            "layer0.texture": null,
+            "layer0.tint": "var(bg)",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "overlay_control",
+            "layer0.texture": null,
+            "layer0.tint": "var(bg_panel)",
+            "layer0.opacity": 1.0,
+            "layer1.opacity": 0.0,
+            "blur": false
+        },
+        {
+            "class": "quick_panel",
+            "layer0.texture": null,
+            "layer0.tint": "var(bg_panel)",
+            "layer0.opacity": 1.0,
+            "dark_content": true
+        },
+        {
+            "class": "quick_panel_row",
+            "layer0.texture": null,
+            "layer0.tint": "var(bg_panel)",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "quick_panel_row",
+            "attributes": [
+                "selected"
+            ],
+            "layer0.texture": null,
+            "layer0.tint": "var(umber)",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "mini_quick_panel_row",
+            "layer0.texture": null,
+            "layer0.tint": "var(bg_panel)",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "mini_quick_panel_row",
+            "attributes": [
+                "selected"
+            ],
+            "layer0.texture": null,
+            "layer0.tint": "var(umber)",
+            "layer0.opacity": 1.0
+        },
+        {
+            "class": "quick_panel_label",
+            "fg": "var(fg)",
+            "match_fg": "var(peach)",
+            "selected_fg": "var(peach)",
+            "selected_match_fg": "var(sky)"
+        },
+        {
+            "class": "quick_panel_path_label",
+            "fg": "var(fg_muted)",
+            "match_fg": "var(sage)",
+            "selected_fg": "var(fg)",
+            "selected_match_fg": "var(peach)"
+        },
+        {
+            "class": "quick_panel_detail_label",
+            "fg": "var(fg_muted)",
+            "match_fg": "var(sage)",
+            "selected_fg": "var(fg)",
+            "selected_match_fg": "var(peach)"
+        },
+        {
+            "class": "quick_panel_score_label",
+            "fg": "var(sage)",
+            "selected_fg": "var(peach)"
+        },
+        {
+            "class": "tooltip_control",
+            "layer0.texture": null,
+            "layer0.tint": "var(bg_panel)",
+            "layer0.opacity": 1.0,
+            "content_margin": [
+                8,
+                6
+            ]
+        },
+        {
+            "class": "puck_control",
+            "layer0.tint": "var(umber)",
+            "layer0.opacity": 0.9
+        },
+        {
+            "class": "grid_layout_control",
+            "border_size": 1,
+            "border_color": "var(umber_border)"
+        }
+    ]
+}
