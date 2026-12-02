@@ -1,0 +1,8 @@
+# Keep the repo screenshot out of the copy Package Control installs for users.
+# Package Control downloads packages via `git archive`, which honours export-ignore.
+screenshots/ export-ignore
+.github/     export-ignore
+
+# Repo housekeeping files are not part of the package either.
+.gitattributes export-ignore
+.gitignore     export-ignore
