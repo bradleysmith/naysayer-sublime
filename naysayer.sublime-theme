@@ -25,10 +25,20 @@
             "layer0.texture": null,
             "layer0.tint": "var(bg)",
             "layer0.opacity": 1.0,
+            "layer1.texture": "Naysayer/assets/sidebar_separator.png",
+            "layer1.tint": "var(umber_border)",
+            "layer1.inner_margin": [
+                0,
+                0,
+                1,
+                0
+            ],
+            "layer1.draw_center": false,
+            "layer1.opacity": 1.0,
             "content_margin": [
                 0,
                 4,
-                0,
+                1,
                 0
             ]
         },

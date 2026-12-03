@@ -12,6 +12,7 @@ Provides both halves of a Sublime look:
 |---|---|
 | `naysayer.sublime-color-scheme` | the editor: syntax highlighting, selection, caret, line highlight, gutter, minimap, ANSI console colours |
 | `naysayer.sublime-theme` | the chrome: sidebar, tabs, status bar, quick panel, tooltips, scrollbars |
+| `assets/` | tiny textures used by the theme (sidebar separator line) |
 
 ## Screenshots
 
